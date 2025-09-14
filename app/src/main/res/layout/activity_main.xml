@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/teal"
+    android:padding="20dp">
+
+    <!-- Breathing Circle -->
+    <View
+        android:id="@+id/breathingCircle"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:padding="30dp"
+        android:background="@drawable/circle" />
+
+    <!-- Breathing Instruction Text -->
+    <TextView
+        android:id="@+id/instructionsText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Inhale slowly..."
+        android:textSize="18sp"
+        android:textColor="@color/teal_light"
+        android:layout_below="@id/breathingCircle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp" />
+
+    <!-- Breathing Level Text -->
+    <TextView
+        android:id="@+id/breathingText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Inhale"
+        android:textSize="24sp"
+        android:textColor="@color/teal_light"
+        android:layout_below="@id/instructionsText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp" />
+
+    <!-- Timer Text -->
+    <TextView
+        android:id="@+id/timerText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Time Left: 30s"
+        android:textSize="18sp"
+        android:textColor="@color/teal_light"
+        android:layout_below="@id/breathingText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp" />
+
+    <!-- Breathing Level Indicator -->
+    <TextView
+        android:id="@+id/levelIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Level: Slow"
+        android:textSize="18sp"
+        android:textColor="@color/teal_light"
+        android:layout_below="@id/timerText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp" />
+
+    <!-- Level Selector RadioGroup -->
+    <RadioGroup
+        android:id="@+id/levelSelector"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/levelIndicator"
+        android:layout_centerHorizontal="true"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <RadioButton
+            android:id="@+id/slowLevel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Slow"
+            android:textSize="16sp"
+            android:textColor="@color/teal_light" />
+        <RadioButton
+            android:id="@+id/moderateLevel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Moderate"
+            android:textSize="16sp"
+            android:textColor="@color/teal_light" />
+        <RadioButton
+            android:id="@+id/fastLevel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fast"
+            android:textSize="16sp"
+            android:textColor="@color/teal_light" />
+    </RadioGroup>
+
+    <!-- Timer Selector RadioGroup -->
+    <RadioGroup
+        android:id="@+id/timerSelector"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/levelSelector"
+        android:layout_centerHorizontal="true"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <RadioButton
+            android:id="@+id/timer30s"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="30s"
+            android:textSize="16sp"
+            android:textColor="@color/teal_light" />
+        <RadioButton
+            android:id="@+id/timer45s"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="45s"
+            android:textSize="16sp"
+            android:textColor="@color/teal_light" />
+        <RadioButton
+            android:id="@+id/timer60s"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="60s"
+            android:textSize="16sp"
+            android:textColor="@color/teal_light" />
+    </RadioGroup>
+
+    <LinearLayout
+        android:id="@+id/buttons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@id/timerSelector"
+        android:layout_marginTop="20dp"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/startButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/teal_dark"
+            android:text="Start"
+            android:textColor="@android:color/white"
+            android:layout_marginEnd="5dp" />
+
+        <Button
+            android:id="@+id/breathingPatterns"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/teal_dark"
+            android:text="Patterns"
+            android:textColor="@android:color/white"
+            android:layout_marginEnd="5dp" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/firebaseUiButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Past Sessions"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:layout_below="@+id/buttons"
+        android:backgroundTint="@color/teal_dark"
+        android:textColor="@android:color/white" />
+
+</RelativeLayout>
